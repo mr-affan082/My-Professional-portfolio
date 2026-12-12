@@ -55,6 +55,17 @@ export const internship = {
 }
 
 export const projects = [
+
+  {
+  title: 'Compressly – File Compressor',
+  tag: 'HTML · CSS · JavaScript · FFmpeg',
+  text: 'All-in-one file compression website that helps users reduce video, image and PDF file sizes directly in their browser. Features quality controls, compression settings and easy downloads.',
+  href: 'https://videocompresso.netlify.app/#video',
+  github: 'https://github.com/mr-affan082/compressly',
+ },
+
+
+  
   {
     title: 'AFUU AI Chatbot',
     tag: 'HTML · CSS · Python · NLP',
